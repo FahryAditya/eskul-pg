@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile Cards</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #eef6fb;
+      font-family: "Poppins", Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      max-width: 900px;
+      padding: 20px;
+    }
+
+    .card {
+      background-color: #fff;
+      border: 2px solid #d9f0ff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      width: 220px;
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 18px rgba(0, 0, 0, 0.15);
+    }
+
+    .card img {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      margin-bottom: 12px;
+      object-fit: cover;
+      border: 3px solid #cce7ff;
+    }
+
+    .card h2 {
+      margin: 8px 0 4px;
+      font-size: 1.2rem;
+      color: #333;
+    }
+
+    .card p {
+      margin: 4px 0;
+      color: #555;
+    }
+
+    .role {
+      font-weight: bold;
+      color: #0077b6;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <img src="https://raw.githubusercontent.com/FahryAditya/New-Project/main/6081c5b4b91f7aad55278d977b3a02fe.jpg" alt="Takuma Haruto" title="Takuma Haruto">
+      <h2>Takuma Haruto</h2>
+      <p class="role">Java Developer</p>
+      <p>Learning Java & Backend Systems</p>
+    </div>
+
+    <div class="card">
+      <img src="https://raw.githubusercontent.com/FahryAditya/New-Project/main/a173d67410dd44f5d2e3b9784504ccec.jpg" alt="Aiko Minase" title="Aiko Minase">
+      <h2>Aiko Minase</h2>
+      <p class="role">UI/UX Designer</p>
+      <p>Designing for people, not pixels</p>
+    </div>
+
+    <div class="card">
+      <img src="https://raw.githubusercontent.com/FahryAditya/New-Project/main/bc4b51bb8b7114edb33ac7371dafbfd8%20(1).jpg" alt="Ren Kaito" title="Ren Kaito">
+      <h2>Ren Kaito</h2>
+      <p class="role">Frontend Engineer</p>
+      <p>Building interactive web apps</p>
+    </div>
+
+    <div class="card">
+      <img src="https://raw.githubusercontent.com/FahryAditya/New-Project/main/107333.jpg" alt="Sakura Natsume" title="Sakura Natsume">
+      <h2>Sakura Natsume</h2>
+      <p class="role">Database Specialist</p>
+      <p>Leading with empathy and clarity</p>
+    </div>
+  </div>
+</body>
+</html>
